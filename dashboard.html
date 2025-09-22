@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Timetable Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <h1 id="roleTitle"></h1>
+
+    <div class="selectors">
+      <label>Department:</label>
+      <select id="departmentSelect">
+        <option value="">-- Select Department --</option>
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="EEE">EEE</option>
+        <option value="MEC">MEC</option>
+        <option value="CIVIL">CIVIL</option>
+      </select>
+
+      <label>Year:</label>
+      <select id="yearSelect">
+        <option value="">-- Select Year --</option>
+        <option value="1">1st Year</option>
+        <option value="2">2nd Year</option>
+        <option value="3">3rd Year</option>
+        <option value="4">4th Year</option>
+      </select>
+
+      <button onclick="showTimetable()">Show Timetable</button>
+    </div>
+
+    <div id="timetableDisplay"></div>
+
+    <!-- Faculty Tools -->
+    <div id="facultyTools" class="faculty-tools" style="display:none;">
+      <h3>Modify Timetable</h3>
+      <label>Day:</label>
+      <select id="daySelect">
+        <option value="0">Mon</option>
+        <option value="1">Tue</option>
+        <option value="2">Wed</option>
+        <option value="3">Thu</option>
+        <option value="4">Fri</option>
+        <option value="5">Sat</option>
+      </select>
+
+      <label>Period:</label>
+      <select id="periodSelect">
+        <option value="1">Period 1</option>
+        <option value="2">Period 2</option>
+        <option value="3">Period 3</option>
+        <option value="4">Period 4</option>
+        <option value="5">Period 5</option>
+        <option value="6">Period 6</option>
+      </select>
+
+      <input type="text" id="newSubject" placeholder="New Subject">
+      <button onclick="updateSubject()">Update</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

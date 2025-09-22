@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  color: #333;
+}
+
+/* Login Page */
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.login-container h1 {
+  margin-bottom: 20px;
+}
+.login-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+}
+.login-container button {
+  padding: 10px 20px;
+  border: none;
+  background: #007BFF;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.login-container button:hover {
+  background: #0056b3;
+}
+.hint {
+  font-size: 12px;
+  margin-top: 15px;
+  color: #666;
+}
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+/* Dashboard */
+.dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.selectors {
+  margin-bottom: 20px;
+}
+.selectors select, .selectors button {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 8px;
+}
+#timetableDisplay table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+#timetableDisplay th, #timetableDisplay td {
+  border: 1px solid #aaa;
+  padding: 10px;
+  text-align: center;
+}
+#timetableDisplay th {
+  background: #007BFF;
+  color: #fff;
+}
+.faculty-tools {
+  margin-top: 30px;
+  padding: 15px;
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+.faculty-tools input, .faculty-tools select, .faculty-tools button {
+  margin: 8px;
+  padding: 8px;
+  border-radius: 6px;
+}
